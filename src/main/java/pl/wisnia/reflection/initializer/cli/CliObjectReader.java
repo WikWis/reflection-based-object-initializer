@@ -1,4 +1,4 @@
-package cli;
+package pl.wisnia.reflection.initializer.cli;
 
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;

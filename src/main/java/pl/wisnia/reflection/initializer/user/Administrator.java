@@ -1,4 +1,4 @@
-package user;
+package pl.wisnia.reflection.initializer.user;
 
 public class Administrator extends User {
 

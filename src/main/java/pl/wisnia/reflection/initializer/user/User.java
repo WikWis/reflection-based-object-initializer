@@ -1,4 +1,4 @@
-package user;
+package pl.wisnia.reflection.initializer.user;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;

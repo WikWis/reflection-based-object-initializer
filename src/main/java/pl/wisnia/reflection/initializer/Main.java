@@ -1,8 +1,8 @@
-package app;
+package pl.wisnia.reflection.initializer;
 
-import cli.CliObjectReader;
-import user.Administrator;
-import user.User;
+import pl.wisnia.reflection.initializer.cli.CliObjectReader;
+import pl.wisnia.reflection.initializer.user.Administrator;
+import pl.wisnia.reflection.initializer.user.User;
 
 import java.lang.reflect.InvocationTargetException;
 import java.util.ArrayList;
